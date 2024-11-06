@@ -1,10 +1,16 @@
-Welcome to the manjaro-provision wiki!
+# Erros comuns
 
-![image](https://github.com/edueo/manjaro-provision/assets/6653555/4a8000fc-28dd-4844-98fe-632c4d2403a1)
+## Autojump
+```
+ Traceback (most recent call last):
+ File "/usr/bin/autojump", line 39, in <module>
+from autojump_argparse import ArgumentParser
+ModuleNotFoundError: No module named 'autojump_argparse'
+```
 
-Esse erro ocorre pois é necessário adicionar a flag --ask-become-pass no comando
+```bash
+sudo cp /usr/lib/python3.11/site-packages/autojump_* /usr/lib/python3.12/site-packages/
 
 ```
-ansible-playbook --ask-become-pass playbook.yml
-```
+
 
